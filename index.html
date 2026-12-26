@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Administrator — demo</title>
+<title>AI Administrator — demo by Adil</title>
 <meta name="description" content="Browser simulation of an AI administrator for small businesses: answers clients and books appointments in messengers. Demo data is fictional.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/tokens.css">
@@ -11,48 +11,58 @@
 <link rel="stylesheet" href="assets/css/components.css">
 <link rel="stylesheet" href="assets/css/layout.css">
 <link rel="stylesheet" href="assets/css/tech.css">
+<script>try{var l=localStorage.getItem("ai-admin-demo-lang");if(l==="ru")document.documentElement.lang="ru";}catch(e){}</script>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
+<a class="skip-link" href="#demo" data-i18n="skip">Skip to the demo</a>
+
 <header class="nav">
-  <a class="logo" href="#top" aria-label="AI Administrator demo home">
-    <span class="logo-mark" aria-hidden="true">✦</span> AI&nbsp;Administrator
+  <a class="logo" href="#top" data-i18n-aria="logoAria" aria-label="Adil — AI Administrator demo, back to top">
+    <span class="logo-mark" aria-hidden="true">✦</span> Adil<span class="logo-sub" data-i18n="logoSub">· AI Administrator</span>
   </a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#demo">Live demo</a>
-    <a href="#features">Features</a>
-    <a href="#channels">Channels</a>
+  <nav class="nav-links" data-i18n-aria="navAria" aria-label="Sections">
+    <a href="#demo" data-i18n="navDemo">Live demo</a>
+    <a href="#features" data-i18n="navFeatures">Features</a>
+    <a href="#channels" data-i18n="navChannels">Channels</a>
   </nav>
-  <a class="btn btn-small" href="#demo">Try the demo <span class="btn-arrow" aria-hidden="true">→</span></a>
+  <div class="nav-right">
+    <div class="lang-switch" role="group" aria-label="Language / Язык">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+    </div>
+    <a class="btn btn-small" href="#demo"><span data-i18n="tryDemo">Try the demo</span> <span class="btn-arrow" aria-hidden="true">→</span></a>
+  </div>
 </header>
 
 <main id="top">
   <section class="hero">
     <div class="hero-stripes" aria-hidden="true"></div>
     <div class="hero-inner">
-      <p class="badge reveal">✦ AI front desk for small business</p>
-      <h1 class="reveal">Never miss a client.<br>Bookings while you work.</h1>
-      <p class="hero-sub reveal">An AI administrator answers questions about services, prices and opening hours, and books appointments right in the messenger — so no enquiry waits until you are free.</p>
+      <p class="badge reveal" data-i18n="badge">✦ AI front desk for small business</p>
+      <h1 class="reveal" data-i18n-html="h1">Never miss a client.<br>Bookings while you work.</h1>
+      <p class="hero-sub reveal" data-i18n="heroSub">An AI administrator answers questions about services, prices and opening hours, and books appointments right in the messenger — so no enquiry waits until you are free.</p>
       <div class="hero-cta reveal">
-        <a class="btn" href="#demo">Try the live demo <span class="btn-arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="#features">See features</a>
+        <a class="btn" href="#demo"><span data-i18n="ctaTry">Try the live demo</span> <span class="btn-arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#features" data-i18n="ctaFeatures">See features</a>
       </div>
-      <p class="hero-note reveal">Browser simulation · fictional demo data · no real booking is made</p>
+      <p class="hero-note reveal" data-i18n="heroNote">Browser simulation · fictional demo data · no real booking is made</p>
 
       <div class="stage" id="demo">
         <div class="dash-circle" aria-hidden="true"></div>
 
         <aside class="float-card float-left reveal" aria-hidden="true">
-          <p class="float-label">New booking</p>
-          <p class="float-big">Confirmed ✓</p>
-          <p class="float-small">Haircut · tomorrow 11:30<br>added to the calendar</p>
-          <span class="float-chip">Demo scenario</span>
+          <p class="float-label" data-i18n="floatNewBooking">New booking</p>
+          <p class="float-big" data-i18n="floatConfirmed">Confirmed ✓</p>
+          <p class="float-small" data-i18n-html="floatBookingDetail">Haircut · tomorrow 11:30<br>added to the calendar</p>
+          <span class="float-chip" data-i18n="floatChip">Demo scenario</span>
         </aside>
 
         <aside class="float-card float-right glass reveal" aria-hidden="true">
-          <p class="float-label light">✦ Client question</p>
-          <p class="float-big light">Answered<br>in seconds</p>
-          <p class="float-small light">Price, hours and location —<br>without waiting for you</p>
+          <p class="float-label light" data-i18n="floatQuestion">✦ Client question</p>
+          <p class="float-big light" data-i18n-html="floatAnswered">Answered<br>in seconds</p>
+          <p class="float-small light" data-i18n-html="floatAnsweredSmall">Price, hours and location —<br>without waiting for you</p>
           <span class="float-arrow" aria-hidden="true">→</span>
         </aside>
 
@@ -63,25 +73,25 @@
               <strong id="chatBusiness">Adil Barbershop</strong>
               <span id="chatChannel">AI administrator · online</span>
             </div>
-            <span class="demo-tag">DEMO</span>
+            <span class="demo-tag" data-i18n="demoTag">DEMO</span>
           </div>
 
-          <div class="channels" id="channels" role="group" aria-label="Choose a channel">
-            <button type="button" class="chip is-active" data-channel="WhatsApp">WhatsApp</button>
-            <button type="button" class="chip" data-channel="Viber">Viber</button>
-            <button type="button" class="chip" data-channel="Instagram">Instagram</button>
-            <button type="button" class="chip" data-channel="Website">Website</button>
+          <div class="channels" id="channels" role="group" data-i18n-aria="channelsAria" aria-label="Choose a channel">
+            <button type="button" class="chip is-active" data-channel="WhatsApp" aria-pressed="true">WhatsApp</button>
+            <button type="button" class="chip" data-channel="Viber" aria-pressed="false">Viber</button>
+            <button type="button" class="chip" data-channel="Instagram" aria-pressed="false">Instagram</button>
+            <button type="button" class="chip" data-channel="Website" aria-pressed="false" data-i18n="website">Website</button>
           </div>
 
           <div class="chat-body" id="chatBody" aria-live="polite"></div>
           <div class="quick" id="quickReplies"></div>
 
           <form class="chat-input" id="chatForm">
-            <label class="sr-only" for="chatText">Message</label>
-            <input id="chatText" type="text" placeholder="Ask about prices, hours, booking…" autocomplete="off">
-            <button type="submit" aria-label="Send message">→</button>
+            <label class="sr-only" for="chatText" data-i18n="msgLabel">Message</label>
+            <input id="chatText" type="text" data-i18n-ph="msgPlaceholder" placeholder="Ask about prices, hours, booking…" autocomplete="off">
+            <button type="submit" data-i18n-aria="sendAria" aria-label="Send message">→</button>
           </form>
-          <p class="chat-foot">Simulation with fictional data. The example business, prices and slots are made up.</p>
+          <p class="chat-foot" data-i18n="chatFoot">Simulation with fictional data. The example business, prices and slots are made up.</p>
         </div>
       </div>
     </div>
@@ -89,47 +99,47 @@
   </section>
 
   <section class="features" id="features">
-    <p class="badge badge-light reveal">What it does</p>
-    <h2 class="reveal">An AI administrator,<br>effortless for your clients</h2>
-    <p class="features-sub reveal">It adapts to any small business — a barbershop is just the example in this demo. Salons, clinics, studios and shops work the same way.</p>
+    <p class="badge badge-light reveal" data-i18n="featBadge">What it does</p>
+    <h2 class="reveal" data-i18n-html="featH2">An AI administrator,<br>effortless for your clients</h2>
+    <p class="features-sub reveal" data-i18n="featSub">It adapts to any small business — a barbershop is just the example in this demo. Salons, clinics, studios and shops work the same way.</p>
 
     <div class="grid">
       <article class="card card-blue reveal">
         <span class="card-icon" aria-hidden="true">◷</span>
-        <h3>Answers 24/7</h3>
-        <p>Clients get a reply at night, on weekends and while you are busy with another customer.</p>
+        <h3 data-i18n="card1t">Answers 24/7</h3>
+        <p data-i18n="card1p">Clients get a reply at night, on weekends and while you are busy with another customer.</p>
       </article>
       <article class="card reveal">
         <span class="card-icon" aria-hidden="true">▦</span>
-        <h3>Booking without double-booking</h3>
-        <p>It offers only free slots and confirms the appointment, so two clients never land on the same time.</p>
+        <h3 data-i18n="card2t">Booking without double-booking</h3>
+        <p data-i18n="card2p">It offers only free slots and confirms the appointment, so two clients never land on the same time.</p>
       </article>
       <article class="card reveal">
         <span class="card-icon" aria-hidden="true">✉</span>
-        <h3>Messaging channels</h3>
-        <p>WhatsApp, Viber, Messenger, Instagram and your website — clients write where they already are.</p>
+        <h3 data-i18n="card3t">Messaging channels</h3>
+        <p data-i18n="card3p">WhatsApp, Viber, Messenger, Instagram and your website — clients write where they already are.</p>
       </article>
       <article class="card reveal">
         <span class="card-icon" aria-hidden="true">◎</span>
-        <h3>Prices, hours, location</h3>
-        <p>The everyday questions are answered instantly from your real price list and schedule.</p>
+        <h3 data-i18n="card4t">Prices, hours, location</h3>
+        <p data-i18n="card4p">The everyday questions are answered instantly from your real price list and schedule.</p>
       </article>
       <article class="card reveal">
         <span class="card-icon" aria-hidden="true">⇄</span>
-        <h3>Handover to a manager</h3>
-        <p>Anything unusual is passed to a human with the conversation history, nothing gets lost.</p>
+        <h3 data-i18n="card5t">Handover to a manager</h3>
+        <p data-i18n="card5p">Anything unusual is passed to a human with the conversation history, nothing gets lost.</p>
       </article>
       <article class="card reveal">
         <span class="card-icon" aria-hidden="true">✦</span>
-        <h3>Adapts to any business</h3>
-        <p>Services, prices and rules are set up for your business — not a template chat script.</p>
+        <h3 data-i18n="card6t">Adapts to any business</h3>
+        <p data-i18n="card6p">Services, prices and rules are set up for your business — not a template chat script.</p>
       </article>
     </div>
 
     <div class="cta-band reveal">
       <div>
-        <h3>Want this for your business?</h3>
-        <p>See more projects and get in touch on the portfolio site.</p>
+        <h3 data-i18n="ctaTitle">Want this for your business?</h3>
+        <p data-i18n="ctaText">See more projects and get in touch on the portfolio site.</p>
       </div>
       <a class="btn" href="https://adillab.is-a.dev/" target="_blank" rel="noopener noreferrer">adillab.is-a.dev <span class="btn-arrow" aria-hidden="true">→</span></a>
     </div>
@@ -137,7 +147,8 @@
 </main>
 
 <footer class="footer">
-  <p>AI Administrator — demo by Adil. Browser simulation, fictional data, no real booking.</p>
+  <p><span data-i18n="footerText">AI Administrator — demo by Adil. Browser simulation, fictional data, no real booking.</span>
+  <a class="footer-link" href="https://adillab.is-a.dev/" target="_blank" rel="noopener noreferrer">adillab.is-a.dev</a></p>
 </footer>
 
 <script src="assets/js/app.js"></script>
