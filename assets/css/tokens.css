@@ -1,0 +1,10 @@
+:root{
+  --h-accent:224;
+  --navy-950:#050B2E; --navy-900:#081452; --navy-800:#0B1E8F;
+  --blue:#2B4BFF; --blue-bright:#4D6BFF; --blue-soft:#E4E9FF;
+  --ink:#0A1230; --muted:#4A5578; --paper:#F6F8FF; --white:#fff;
+  --radius:24px; --radius-lg:28px;
+  --shadow-card:0 24px 60px -24px rgba(5,11,46,.45);
+  --shadow-soft:0 18px 45px -20px rgba(11,30,143,.35);
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}

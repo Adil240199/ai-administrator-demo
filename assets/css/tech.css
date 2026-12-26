@@ -1,0 +1,5 @@
+/* tech.css — final packaging layer (loaded last): demo polish */
+::selection{background:var(--blue);color:#fff}
+.chat-body{scrollbar-width:thin;scrollbar-color:#B9C8FA transparent}
+.chat-body::-webkit-scrollbar{width:6px}
+.chat-body::-webkit-scrollbar-thumb{background:#B9C8FA;border-radius:99px}
