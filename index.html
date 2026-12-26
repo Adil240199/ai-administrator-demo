@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Administrator — demo</title>
+<meta name="description" content="Browser simulation of an AI administrator for small businesses: answers clients and books appointments in messengers. Demo data is fictional.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/tech.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="AI Administrator demo home">
+    <span class="logo-mark" aria-hidden="true">✦</span> AI&nbsp;Administrator
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#demo">Live demo</a>
+    <a href="#features">Features</a>
+    <a href="#channels">Channels</a>
+  </nav>
+  <a class="btn btn-small" href="#demo">Try the demo <span class="btn-arrow" aria-hidden="true">→</span></a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-stripes" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="badge reveal">✦ AI front desk for small business</p>
+      <h1 class="reveal">Never miss a client.<br>Bookings while you work.</h1>
+      <p class="hero-sub reveal">An AI administrator answers questions about services, prices and opening hours, and books appointments right in the messenger — so no enquiry waits until you are free.</p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="#demo">Try the live demo <span class="btn-arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#features">See features</a>
+      </div>
+      <p class="hero-note reveal">Browser simulation · fictional demo data · no real booking is made</p>
+
+      <div class="stage" id="demo">
+        <div class="dash-circle" aria-hidden="true"></div>
+
+        <aside class="float-card float-left reveal" aria-hidden="true">
+          <p class="float-label">New booking</p>
+          <p class="float-big">Confirmed ✓</p>
+          <p class="float-small">Haircut · tomorrow 11:30<br>added to the calendar</p>
+          <span class="float-chip">Demo scenario</span>
+        </aside>
+
+        <aside class="float-card float-right glass reveal" aria-hidden="true">
+          <p class="float-label light">✦ Client question</p>
+          <p class="float-big light">Answered<br>in seconds</p>
+          <p class="float-small light">Price, hours and location —<br>without waiting for you</p>
+          <span class="float-arrow" aria-hidden="true">→</span>
+        </aside>
+
+        <div class="chat-card reveal">
+          <div class="chat-head">
+            <span class="avatar" aria-hidden="true">✦</span>
+            <div class="chat-title">
+              <strong id="chatBusiness">Adil Barbershop</strong>
+              <span id="chatChannel">AI administrator · online</span>
+            </div>
+            <span class="demo-tag">DEMO</span>
+          </div>
+
+          <div class="channels" id="channels" role="group" aria-label="Choose a channel">
+            <button type="button" class="chip is-active" data-channel="WhatsApp">WhatsApp</button>
+            <button type="button" class="chip" data-channel="Viber">Viber</button>
+            <button type="button" class="chip" data-channel="Instagram">Instagram</button>
+            <button type="button" class="chip" data-channel="Website">Website</button>
+          </div>
+
+          <div class="chat-body" id="chatBody" aria-live="polite"></div>
+          <div class="quick" id="quickReplies"></div>
+
+          <form class="chat-input" id="chatForm">
+            <label class="sr-only" for="chatText">Message</label>
+            <input id="chatText" type="text" placeholder="Ask about prices, hours, booking…" autocomplete="off">
+            <button type="submit" aria-label="Send message">→</button>
+          </form>
+          <p class="chat-foot">Simulation with fictional data. The example business, prices and slots are made up.</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-cut" aria-hidden="true"></div>
+  </section>
+
+  <section class="features" id="features">
+    <p class="badge badge-light reveal">What it does</p>
+    <h2 class="reveal">An AI administrator,<br>effortless for your clients</h2>
+    <p class="features-sub reveal">It adapts to any small business — a barbershop is just the example in this demo. Salons, clinics, studios and shops work the same way.</p>
+
+    <div class="grid">
+      <article class="card card-blue reveal">
+        <span class="card-icon" aria-hidden="true">◷</span>
+        <h3>Answers 24/7</h3>
+        <p>Clients get a reply at night, on weekends and while you are busy with another customer.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-icon" aria-hidden="true">▦</span>
+        <h3>Booking without double-booking</h3>
+        <p>It offers only free slots and confirms the appointment, so two clients never land on the same time.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-icon" aria-hidden="true">✉</span>
+        <h3>Messaging channels</h3>
+        <p>WhatsApp, Viber, Messenger, Instagram and your website — clients write where they already are.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-icon" aria-hidden="true">◎</span>
+        <h3>Prices, hours, location</h3>
+        <p>The everyday questions are answered instantly from your real price list and schedule.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-icon" aria-hidden="true">⇄</span>
+        <h3>Handover to a manager</h3>
+        <p>Anything unusual is passed to a human with the conversation history, nothing gets lost.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-icon" aria-hidden="true">✦</span>
+        <h3>Adapts to any business</h3>
+        <p>Services, prices and rules are set up for your business — not a template chat script.</p>
+      </article>
+    </div>
+
+    <div class="cta-band reveal">
+      <div>
+        <h3>Want this for your business?</h3>
+        <p>See more projects and get in touch on the portfolio site.</p>
+      </div>
+      <a class="btn" href="https://adillab.is-a.dev/" target="_blank" rel="noopener noreferrer">adillab.is-a.dev <span class="btn-arrow" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>AI Administrator — demo by Adil. Browser simulation, fictional data, no real booking.</p>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
